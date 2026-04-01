@@ -1,0 +1,286 @@
+/* ================= RESET (Home Light Theme) ================= */
+/* Home Section Styles Removed - Replacing with Tailwind in Home.jsx */
+
+/* ================= RESET ================= */
+/* About Section Styles Removed - Replacing with Tailwind in About.jsx */
+
+/* Services Section Styles Removed - Replacing with Tailwind in Services.jsx */
+
+/* Resume Section Styles Removed - Replacing with Tailwind to fix lint and style issues */
+
+/* Projects Section (Light Theme) */
+.projects-section {
+  min-height: 100vh;
+  padding: 140px 10% 80px;
+  /* Fixed Navbar Gap */
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  color: #1e293b;
+}
+
+/* Header */
+.projects-header {
+  text-align: center;
+  margin-bottom: 60px;
+  animation: fadeDown 1s ease;
+}
+
+.projects-header h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.projects-header p {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+/* Grid */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+/* Card */
+.project-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  transition: 0.4s;
+  animation: fadeUp 1.2s ease;
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Hover */
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(37, 99, 235, 0.15);
+}
+
+/* Image */
+.project-img {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.project-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.project-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Content */
+.project-content {
+  padding: 30px;
+  text-align: center;
+}
+
+/* Title */
+.project-content h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #1e3a8a;
+}
+
+/* Text */
+.project-content p {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.project-btns {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.project-btns a {
+  padding: 10px 24px;
+  border-radius: 30px;
+  background: transparent;
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover Button */
+.project-btns a:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 60px 6%;
+  }
+
+  .projects-header h1 {
+    font-size: 32px;
+  }
+}
+
+/* Main Section (Certificate - Light Theme) */
+.cert-section {
+  min-height: 100vh;
+  padding: 140px 10% 80px;
+  /* Fixed Navbar Gap */
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  color: #1e293b;
+}
+
+/* Header */
+.cert-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.cert-header h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.cert-header p {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+/* Grid */
+.cert-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+/* Card */
+.cert-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: 0.4s ease;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Hover Effect */
+.cert-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(37, 99, 235, 0.15);
+}
+
+/* Image Box */
+.cert-img {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+/* Image */
+.cert-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+/* Zoom on Hover */
+.cert-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Projects, Certificates, and Contact Styles Removed - Replacing with Tailwind */
+
+/* Animations */
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section {
+    padding: 60px 6%;
+  }
+
+  .contact-header h1 {
+    font-size: 32px;
+  }
+}
